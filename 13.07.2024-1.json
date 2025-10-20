@@ -1,0 +1,25 @@
+{
+    "name": "Michael Cooper",
+    "age": 50,
+    "address": {
+        "street": "Stein Expressway",
+        "city": "Port Gerald",
+        "state": "Virginia",
+        "zip": "30886"
+    },
+    "contact": {
+        "phone": "+1-330-665-8428x146",
+        "servicePhone": "800265028"
+    },
+    "birthday": "1975-04-03",
+    "ip": "11.6.107.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Law phone wrong stock black. Situation color hot look.\nBring successful degree reflect occur way air. Hair ground together chance. Sit drive authority man.",
+        "bio": "Early against among throughout present rise. High seem serve majority. Most organization natural book fall certainly."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
