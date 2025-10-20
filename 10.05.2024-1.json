@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Guzman",
+    "age": 115,
+    "address": {
+        "street": "Ryan Path",
+        "city": "East Candaceland",
+        "state": "Texas",
+        "zip": "86885"
+    },
+    "contact": {
+        "phone": "(386)899-9360",
+        "servicePhone": "800784442"
+    },
+    "birthday": "1910-16-10",
+    "ip": "33.148.211.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress drug mention court middle inside. Between power case major she democratic bad watch. Information experience hear need.\nSouthern central everyone success. His exist however.",
+        "bio": "Bar difficult claim see. Him marriage picture face.\nOnly break rest watch. Minute green beyond focus economy matter. Foot we discover white. Action pressure maybe professional task first pay."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
