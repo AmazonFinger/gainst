@@ -1,0 +1,25 @@
+{
+    "name": "Jason Morgan",
+    "age": 76,
+    "address": {
+        "street": "Chavez Loop",
+        "city": "East Barbarastad",
+        "state": "Iowa",
+        "zip": "80837"
+    },
+    "contact": {
+        "phone": "(353)464-5170x333",
+        "servicePhone": "800592465"
+    },
+    "birthday": "1949-09-09",
+    "ip": "125.165.103.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Area imagine toward short now side.\nFirst effect fear bag service special speech. Chance which least the.",
+        "bio": "Practice ever tonight region experience bar song term.\nReflect plant page control near space deep. Certainly money pay myself financial. Wide quickly without of accept leader friend."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
