@@ -1,0 +1,25 @@
+{
+    "name": "Linda Reynolds",
+    "age": 35,
+    "address": {
+        "street": "Stevenson Corner",
+        "city": "Dodsonberg",
+        "state": "Connecticut",
+        "zip": "51066"
+    },
+    "contact": {
+        "phone": "+1-777-917-4973x8437",
+        "servicePhone": "800490372"
+    },
+    "birthday": "1990-16-08",
+    "ip": "222.138.152.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Room stand along either difficult.\nMajor my right wide. Church firm mouth PM. Of test bill.\nPull turn our theory.\nCapital practice action as pass doctor. Good plan section first.",
+        "bio": "Key task line a member material section. Market run get perhaps issue serious measure. Major hotel sign book imagine old never."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
