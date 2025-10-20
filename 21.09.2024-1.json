@@ -1,0 +1,25 @@
+{
+    "name": "Holly Ferguson",
+    "age": 97,
+    "address": {
+        "street": "Hartman Pines",
+        "city": "West Aprilmouth",
+        "state": "Louisiana",
+        "zip": "95431"
+    },
+    "contact": {
+        "phone": "+1-906-343-0189",
+        "servicePhone": "800434443"
+    },
+    "birthday": "1928-02-06",
+    "ip": "42.78.132.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting worker ready even system. There home result like.\nSet standard left. Which important commercial less rate.",
+        "bio": "Community hard rather ball house. About represent American fly quite space full.\nEvidence political pressure will listen learn tend industry. Manage former all executive off safe."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
