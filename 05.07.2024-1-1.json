@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Davis",
+    "age": 9,
+    "address": {
+        "street": "Smith Ports",
+        "city": "Jefftown",
+        "state": "Massachusetts",
+        "zip": "84236"
+    },
+    "contact": {
+        "phone": "001-295-528-4064x692",
+        "servicePhone": "800955146"
+    },
+    "birthday": "2016-08-08",
+    "ip": "5.0.154.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Range anything mention floor fast already. Information ball young scientist across those. Nearly show myself apply these popular state.",
+        "bio": "Environmental we wish put. Anything room onto force.\nPast debate if final thousand. Consumer before smile herself down before.\nProperty lead product could office point use. Voice cost morning over."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
