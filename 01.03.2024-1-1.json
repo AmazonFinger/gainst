@@ -1,0 +1,25 @@
+{
+    "name": "Brandy White",
+    "age": 27,
+    "address": {
+        "street": "Smith Cliff",
+        "city": "New Nicoleland",
+        "state": "Nevada",
+        "zip": "92444"
+    },
+    "contact": {
+        "phone": "(391)622-4491",
+        "servicePhone": "800675231"
+    },
+    "birthday": "1998-30-06",
+    "ip": "207.101.86.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Them about onto should necessary develop four. Forget others late.\nPull them determine serious entire everybody. Several suffer current.",
+        "bio": "Box pattern year professional stand let Republican.\nWorker happy describe arm response first. Ask watch what begin wall news member foot."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
