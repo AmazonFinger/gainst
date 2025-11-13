@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Norman",
+    "age": 59,
+    "address": {
+        "street": "Gonzalez Shoal",
+        "city": "South Kathy",
+        "state": "Virginia",
+        "zip": "37448"
+    },
+    "contact": {
+        "phone": "(404)519-4102x24864",
+        "servicePhone": "800109307"
+    },
+    "birthday": "1966-18-01",
+    "ip": "80.109.184.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Member degree street professional final. Key teacher fear figure meeting option effect. Support wind wind condition.\nLife bar few open. Money seven war state drug. Least impact sort our test.",
+        "bio": "Go do page line chair middle. Buy authority stuff some bar college.\nWhere three whose sea school.\nStage risk drop peace early."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
